@@ -50,7 +50,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 
 | Fact | Value | Source | Changed |
 |---|---|---|---|
-| `us_401k_elective_deferral_limit` | $24,500 | [irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) | 2026-12-10 |
+| `us_401k_elective_deferral_limit` | $24,500 (re-checking) | [irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) | 2026-12-10 |
 | `us_ira_contribution_limit` | $7,500 | [irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) | 2026-12-10 |
 | `us_irs_business_mileage_rate` | $0.76 / mile | [irs.gov](https://www.irs.gov/tax-professionals/standard-mileage-rates) | 2026-12-10 |
 | `us_social_security_wage_base` | $184,500 | [ssa.gov](https://www.ssa.gov/oact/cola/cbb.html) | 2026-12-10 |
@@ -128,7 +128,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 | `google_account_inactive_years` | 2 years | [support.google.com](https://support.google.com/accounts/answer/12418290) | 2026-12-25 |
 | `oracle_always_free_idle_days` | 7 days | [docs.oracle.com](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm) | 2026-12-25 |
 
-Updated 2026-12-27.
+Updated 2026-12-28.
 <!-- facts:end -->
 
 ## Use it
