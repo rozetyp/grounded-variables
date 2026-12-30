@@ -174,7 +174,7 @@ curl -H "Authorization: Bearer $GROUNDER_API_KEY" https://grounder.dev/v/uk_nati
 ## Limits
 
 - Values are read from the linked pages, not reviewed by a tax or legal professional. Nothing here is advice. If a value disagrees with its source, the source is right, and please open an issue.
-- `facts.json` is rebuilt once a day and Grounder re-reads each catalog source once a day, so a value can be up to two days behind its page. Variables you declare yourself can be checked more often.
+- `facts.json` is rebuilt twice a day and Grounder re-reads each catalog source once a day, so a value is usually no more than about a day behind its page. Variables you declare yourself can be checked more often.
 
 ## License
 
