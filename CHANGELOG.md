@@ -2,6 +2,10 @@
 
 Every value that changed, newest first. Tracking began on 2026-12-10 with the values in facts.json.
 
+## 2026-12-30
+
+- `ubuntu_latest_lts`: 26.04.1 → 26.04 ([source](https://ubuntu.com/download/server))
+
 ## 2026-12-25
 
 - `rust_latest_version`: 1.100.1 → 1.101.0 ([source](https://doc.rust-lang.org/stable/releases.html))
