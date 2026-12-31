@@ -50,7 +50,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 
 | Fact | Value | Source | Changed |
 |---|---|---|---|
-| `us_401k_elective_deferral_limit` | $24,500 (re-checking) | [irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) | 2026-12-10 |
+| `us_401k_elective_deferral_limit` | $24,500 | [irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) | 2026-12-10 |
 | `us_ira_contribution_limit` | $7,500 | [irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) | 2026-12-10 |
 | `us_irs_business_mileage_rate` | $0.76 / mile | [irs.gov](https://www.irs.gov/tax-professionals/standard-mileage-rates) | 2026-12-10 |
 | `us_social_security_wage_base` | $184,500 | [ssa.gov](https://www.ssa.gov/oact/cola/cbb.html) | 2026-12-10 |
@@ -93,7 +93,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 | `rust_latest_version` | 1.101.0 | [doc.rust-lang.org](https://doc.rust-lang.org/stable/releases.html) | 2026-12-25 |
 | `postgresql_latest_version` | 19.0 | [postgresql.org](https://www.postgresql.org/) | 2026-12-10 |
 | `kubernetes_latest_version` | 1.38.0 | [kubernetes.io](https://kubernetes.io/releases/) | 2026-12-18 |
-| `ubuntu_latest_lts` | 26.04 | [ubuntu.com](https://ubuntu.com/download/server) | 2026-12-30 |
+| `ubuntu_latest_lts` | 26.04.1 | [ubuntu.com](https://ubuntu.com/download/server) | 2026-12-31 |
 
 ### AI models
 
@@ -128,7 +128,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 | `google_account_inactive_years` | 2 years | [support.google.com](https://support.google.com/accounts/answer/12418290) | 2026-12-25 |
 | `oracle_always_free_idle_days` | 7 days | [docs.oracle.com](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm) | 2026-12-25 |
 
-Updated 2026-12-30.
+Updated 2026-12-31.
 <!-- facts:end -->
 
 ## Use it
