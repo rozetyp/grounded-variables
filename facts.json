@@ -294,7 +294,7 @@
       "question": "After how many minutes of inactivity does the compute of a Neon Free plan project scale to zero?",
       "source": "https://neon.com/docs/introduction/scale-to-zero",
       "quote": "Neon compute scales to zero after an inactive period of 5 minutes. For Neon Free plan users, this setting is fixed.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -305,7 +305,7 @@
       "question": "After how many minutes without inbound traffic does a free Render web service spin down?",
       "source": "https://render.com/docs/free",
       "quote": "Render spins down a Free web service that goes 15 minutes without receiving any inbound traffic.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -316,7 +316,7 @@
       "question": "How many days after creation does a free Render Postgres database expire?",
       "source": "https://render.com/docs/free",
       "quote": "Free Render Postgres databases expire 30 days after creation.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -327,7 +327,7 @@
       "question": "How many days after it expires is a free Render Postgres database deleted?",
       "source": "https://render.com/docs/free",
       "quote": "After a Free database expires, you have a grace period of 14 days to upgrade it to a paid compute plan. After the grace period, Render deletes the database (along with all of its data).",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -338,7 +338,7 @@
       "question": "After how many minutes of inactivity does a GitHub codespace stop by default?",
       "source": "https://docs.github.com/en/codespaces/about-codespaces/understanding-the-codespace-lifecycle",
       "quote": "By default, a codespace will time out after 30 minutes of inactivity, but you can customize the duration of the timeout period for new codespaces that you create.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -349,7 +349,7 @@
       "question": "After how many days of inactivity is a stopped GitHub codespace deleted by default?",
       "source": "https://docs.github.com/en/codespaces/setting-your-user-preferences/configuring-automatic-deletion-of-your-codespaces",
       "quote": "By default, GitHub Codespaces are automatically deleted after they have been stopped and have remained inactive for 30 days.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -360,7 +360,7 @@
       "question": "After how many hours without traffic does a Streamlit Community Cloud app go to sleep?",
       "source": "https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app",
       "quote": "All apps without traffic for 12 hours go to sleep.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -371,7 +371,7 @@
       "question": "After how many days of low activity is a free Supabase project paused?",
       "source": "https://supabase.com/docs/guides/platform/free-project-pausing",
       "quote": "Supabase pauses Free Plan projects that show low activity over a 7-day period to save server resources.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -382,7 +382,7 @@
       "question": "After how many consecutive days of inactivity is a free Zilliz Cloud cluster suspended?",
       "source": "https://docs.zilliz.com/docs/free-and-serverless-clusters",
       "quote": "Free clusters are automatically suspended after 7 consecutive days of inactivity and can be resumed at any time.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -393,7 +393,7 @@
       "question": "After how many weeks without use is a free Qdrant Cloud cluster suspended?",
       "source": "https://qdrant.tech/documentation/cloud/create-cluster/",
       "quote": "If unused, free tier clusters are automatically suspended after 1 week, and deleted after 4 weeks of inactivity if not reactivated.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -404,7 +404,7 @@
       "question": "After how many weeks of inactivity is a free Qdrant Cloud cluster deleted?",
       "source": "https://qdrant.tech/documentation/cloud/create-cluster/",
       "quote": "If unused, free tier clusters are automatically suspended after 1 week, and deleted after 4 weeks of inactivity if not reactivated.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -415,7 +415,7 @@
       "question": "After how many days of inactivity is a free Weaviate Cloud database suspended?",
       "source": "https://docs.weaviate.io/cloud/manage-clusters/create",
       "quote": "After 7 days of inactivity , the database is suspended and your data is preserved.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -426,7 +426,7 @@
       "question": "After how many days of total inactivity is a free Weaviate Cloud database permanently deleted?",
       "source": "https://docs.weaviate.io/cloud/manage-clusters/create",
       "quote": "If a database stays inactive, it is permanently deleted after 30 days of total inactivity (about 23 days after it is suspended).",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -437,7 +437,7 @@
       "question": "After how many days without use is a free Redis Cloud database deleted?",
       "source": "https://support.redislabs.com/hc/en-us/articles/34131767970450-Preventing-Database-Deletion-Due-to-Inactivity-in-Redis-Cloud",
       "quote": "Free and trial subscriptions: May be deleted after approximately 14 days of inactivity.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -448,7 +448,7 @@
       "question": "After how many days of inactivity is a free Upstash Redis database deleted?",
       "source": "https://upstash.com/docs/redis/help/faq",
       "quote": "Free tier databases that receive no requests are deleted after about 30 days of inactivity.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -459,7 +459,7 @@
       "question": "After how many days without activity does MongoDB Atlas pause a free cluster?",
       "source": "https://www.mongodb.com/docs/atlas/pause-terminate-cluster/",
       "quote": "Atlas automatically pauses all inactive Free clusters (formerly known as M0 ) after 30 days.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -470,7 +470,7 @@
       "question": "After how many months does a web app on a new free PythonAnywhere account expire if it is not renewed?",
       "source": "https://help.pythonanywhere.com/pages/FreeAccountsFeatures/",
       "quote": "1 web app with 1 web worker and 1 month expiry",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -481,7 +481,7 @@
       "question": "After how many days without repository activity does GitHub disable scheduled workflows in a public repository?",
       "source": "https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows",
       "quote": "In a public repository, scheduled workflows are automatically disabled when no repository activity has occurred in 60 days.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -492,7 +492,7 @@
       "question": "Under the Dropbox Terms of Service in effect today, after how many consecutive months without access can Dropbox close an account that has no paid plan?",
       "source": "https://www.dropbox.com/terms",
       "quote": "you don’t have a Paid Account and haven't accessed our Services for 12 consecutive months.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -503,7 +503,7 @@
       "question": "After how many years without use can a personal Google Account be deleted?",
       "source": "https://support.google.com/accounts/answer/12418290",
       "quote": "Google reserves the right to delete an inactive Google Account and its activity and data if you are inactive across Google for at least two years.",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     },
@@ -513,8 +513,8 @@
       "area": "free-plans",
       "question": "Over how many days must an Oracle Cloud Always Free compute instance be idle before it can be reclaimed?",
       "source": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
-      "quote": "Oracle will deem virtual machine and bare metal compute instances as idle if, during a 7-day period, the following are true",
-      "checked_at": "2026-12-30",
+      "quote": "Oracle will deem virtual machine and bare metal compute instances as idle if, during a 7-day period, the following are true:",
+      "checked_at": "2026-12-31",
       "rechecking": false,
       "changed_at": "2026-12-25"
     }
