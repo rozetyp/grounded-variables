@@ -70,7 +70,7 @@ def fmt(f):
     if v is None:
         return "-"
     if u == "USD" or u.startswith("USD per"):
-        s = f"${v:,.2f}".replace(".00", "") if isinstance(v, (int, float)) else str(v)
+        s = (f"${v:,.2f}" if round(v, 2) == v else f"${v:,}").replace(".00", "") if isinstance(v, (int, float)) else str(v)
         return s + (u[3:] and " " + u[4:].replace("per ", "/ ") if u != "USD" else "")
     if u.startswith("GBP"):
         s = f"£{v:,.2f}".replace(".00", "")

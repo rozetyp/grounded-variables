@@ -64,7 +64,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 |---|---|---|---|
 | `us_401k_elective_deferral_limit` | $25,500 | [irs.gov](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500) | 2027-01-01 |
 | `us_ira_contribution_limit` | $7,500 | [irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) | 2026-12-10 |
-| `us_irs_business_mileage_rate` | $0.77 / mile | [irs.gov](https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027) | 2027-01-01 |
+| `us_irs_business_mileage_rate` | $0.765 / mile | [irs.gov](https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027) | 2027-01-01 |
 | `us_social_security_wage_base` | $192,300 | [ssa.gov](https://www.ssa.gov/oact/cola/cbb.html) | 2027-01-01 |
 | `us_social_security_cola` | 3.6% | [ssa.gov](https://www.ssa.gov/oact/cola/latestCOLA.html) | 2026-12-10 |
 | `us_federal_minimum_wage` | $7.25 / hour | [dol.gov](https://www.dol.gov/agencies/whd/minimum-wage) | 2026-12-10 |
