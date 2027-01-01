@@ -2,9 +2,9 @@
 
 **Values your code depends on, each defined by one sentence and kept current from the page that states it.**
 
-A Grounded Variable is a value your code depends on that someone else changes: a tax limit, a VAT rate, the latest Python version, a vendor's newest model, how long a free plan keeps an unused database. You define it by what it means, not by where it sits on a page. [Grounder](https://grounder.dev/variables) finds the page that states it, works out which value your sentence means, and keeps it current, with the line from the page as proof.
+A Grounded Variable is any value your code depends on that someone else changes: what an API costs, the latest version of a library, a plan's limit, a rule in someone's terms, a tax rate, who runs a company. You define it by what it means, not by where it sits on a page. [Grounder](https://grounder.dev/variables) finds the page that states it, works out which value your sentence means, and keeps it current, with the line from the page as proof.
 
-This repo is a public catalog of ready-made ones, as JSON, refreshed daily: 401(k) and IRS limits, minimum wages, VAT and interest rates, the latest Python, Go and Rust versions, the current Node.js LTS, the current Anthropic and OpenAI models, and when 17 free plans pause or delete an unused project. To make your own, see [Any page, any value](#any-page-any-value).
+This repo is a public catalog of ready-made ones, as JSON, refreshed daily: Stripe fees, OpenAI, Claude and GitHub Copilot prices, 401(k) and IRS limits, minimum wages, VAT and interest rates, the latest Python, Go and Rust versions, the current Node.js LTS, the current Anthropic and OpenAI models, and when 17 free plans pause or delete an unused project. To make your own, see [Any page, any value](#any-page-any-value).
 
 Read them as web pages, grouped by topic, at [grounder.dev/constants](https://grounder.dev/constants). One page is built on them: [what happens to your free project when you stop using it](https://grounder.dev/free-plans).
 
@@ -14,17 +14,17 @@ Until December 2026 this repo was called `live-constants`. Old links lead here, 
 
 You write:
 
-> The maximum elective deferral an employee can contribute to a 401(k) plan for the current tax year, in US dollars, not counting catch-up contributions.
+> The standard Claude API price of Claude Opus 5.6 per 1 million input tokens, in US dollars, not cached and not batch.
 
-The [IRS page](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) that answers it states more than a dozen dollar amounts: $17,000 for SIMPLE 401(k) plans, $8,000 and $11,250 in catch-up contributions, a $72,000 overall limit, $19,500 in a worked example from 2020, and the answer. You get one value:
+The [pricing page](https://platform.claude.com/docs/en/about-claude/pricing) that answers it lists prices for many models, with separate ones for output, caching and batch. You get one value:
 
 ```python
-us_401k_elective_deferral_limit = 24500  # USD
+claude_opus_5_6_input_price = 4  # USD per 1M tokens
 ```
 
-with the line from the page that says so: *"The limit on employee elective deferrals (for traditional and safe harbor plans) is: $24,500 in 2026, subject to cost-of-living adjustments"*.
+with the line from the page that says so: *"Claude Opus 5.6 For long-running agentic coding and knowledge work | $4 / MTok"*.
 
-When a new limit takes effect, the value follows it. The name and the sentence stay the same, so the code that reads it doesn't change.
+When the page states a new price, the value follows it at the next check. If the page stops giving today's answer, the value is marked as not confirmed. The name and the sentence stay the same, so the code that reads it doesn't change.
 
 ## Why not hardcode it, scrape it or ask a chatbot?
 
@@ -36,8 +36,6 @@ When a new limit takes effect, the value follows it. The name and the sentence s
 ## Any page, any value
 
 A Grounded Variable can be a number, a version, a name, a date, a yes/no or a short sentence, from any page Grounder can read: a competitor's plan price, a vendor's free-tier limit, whether a product is in stock, a company's current CEO. Give the page that states it when you know it. If you don't, describe the value and Grounder looks for the page.
-
-How often that works, in our own test of December 2026: with the page given, 29 of 29 numbers were right, and 16 of 20 sentences were answered, none of them wrong. When Grounder had to find the page, 25 of 30 numbers and 19 of 35 sentences started without help; one of those numbers was wrong, and some of the sentences were only partly right. [Details](https://grounder.dev/variables/docs#reliability).
 
 This catalog takes each fact from its official source because the catalog is a public reference. To keep your own, [declare them on Grounder](https://grounder.dev/variables/docs#declare): private on any plan, or public on a paid one. In the API they are plain variables: `/v1/variables`, `/v/{name}` and the MCP tool `get_variable`.
 
@@ -137,14 +135,14 @@ Updated 2027-01-01.
 
 ```bash
 curl -s https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json | jq '.facts.us_401k_elective_deferral_limit.value'
-# 24500
+# 25500
 ```
 
 ```python
 import json, urllib.request
 facts = json.load(urllib.request.urlopen(
     "https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json"))["facts"]
-limit = facts["us_401k_elective_deferral_limit"]["value"]   # 24500
+limit = facts["us_401k_elective_deferral_limit"]["value"]   # 25500
 ```
 
 Besides `value` and `unit`, each fact carries its catalog `area`, its defining sentence (`question`), its `source` page and `quote`, when it was last read (`checked_at`) and last changed (`changed_at`), and `rechecking`, which is true when the latest read was held back and the last confirmed value is shown instead.

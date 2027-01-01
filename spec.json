@@ -1,4 +1,78 @@
 {
+  "prices": [
+    {
+      "name": "stripe_us_card_percent_fee",
+      "type": "number",
+      "unit": "percent",
+      "question": "The percentage fee Stripe charges per successful domestic online card transaction on standard US pricing, as a percent.",
+      "pin": "https://stripe.com/pricing",
+      "verified": 2.9
+    },
+    {
+      "name": "stripe_us_card_fixed_fee",
+      "type": "number",
+      "unit": "USD",
+      "question": "The fixed fee Stripe adds per successful domestic online card transaction on standard US pricing, in US dollars.",
+      "pin": "https://stripe.com/pricing",
+      "verified": 0.3
+    },
+    {
+      "name": "openai_gpt_6_3_astra_input_price",
+      "type": "number",
+      "unit": "USD per 1M tokens",
+      "question": "The standard OpenAI API price of GPT-6.3 Astra per 1 million input tokens, in US dollars, not cached and not batch.",
+      "pin": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "verified": 8
+    },
+    {
+      "name": "openai_gpt_6_3_astra_output_price",
+      "type": "number",
+      "unit": "USD per 1M tokens",
+      "question": "The standard OpenAI API price of GPT-6.3 Astra per 1 million output tokens, in US dollars, not batch.",
+      "pin": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "verified": 40
+    },
+    {
+      "name": "chatgpt_plus_monthly_price",
+      "type": "number",
+      "unit": "USD per month",
+      "question": "The monthly price of ChatGPT Plus in the US, in US dollars.",
+      "pin": "https://chatgpt.com/pricing/",
+      "verified": 20
+    },
+    {
+      "name": "claude_opus_5_6_input_price",
+      "type": "number",
+      "unit": "USD per 1M tokens",
+      "question": "The standard Claude API price of Claude Opus 5.6 per 1 million input tokens, in US dollars, not cached and not batch.",
+      "pin": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "verified": 4
+    },
+    {
+      "name": "claude_opus_5_6_output_price",
+      "type": "number",
+      "unit": "USD per 1M tokens",
+      "question": "The standard Claude API price of Claude Opus 5.6 per 1 million output tokens, in US dollars, not batch.",
+      "pin": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "verified": 20
+    },
+    {
+      "name": "claude_pro_monthly_price",
+      "type": "number",
+      "unit": "USD per month",
+      "question": "The price of Claude Pro per month when billed monthly, in US dollars.",
+      "pin": "https://claude.com/pricing",
+      "verified": 20
+    },
+    {
+      "name": "github_copilot_pro_monthly_price",
+      "type": "number",
+      "unit": "USD per month",
+      "question": "The price of GitHub Copilot Pro per month for an individual, in US dollars.",
+      "pin": "https://github.com/features/copilot/plans",
+      "verified": 10
+    }
+  ],
   "us-tax-payroll": [
     {
       "name": "us_401k_elective_deferral_limit",

@@ -9,7 +9,8 @@ import datetime as dt, json, os, pathlib, re, sys, time, urllib.error, urllib.re
 
 API = os.environ.get("GROUNDER_API", "https://grounder.dev")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-AREAS = {"us-tax-payroll": "US tax, payroll and benefits", "uk-eu-tax": "UK and EU tax and wages",
+AREAS = {"prices": "Prices of tools apps are built on",
+         "us-tax-payroll": "US tax, payroll and benefits", "uk-eu-tax": "UK and EU tax and wages",
          "rates-inflation": "Central bank rates and inflation", "travel-government-fees": "Postage and fees",
          "software-versions": "Software versions", "ai-models": "AI models",
          "free-plans": "What free plans do when nobody uses them"}
