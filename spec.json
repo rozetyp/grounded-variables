@@ -5,8 +5,8 @@
       "type": "number",
       "unit": "USD",
       "question": "The maximum elective deferral an employee can contribute to a 401(k) plan for the current tax year, in US dollars, not counting catch-up contributions.",
-      "pin": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits",
-      "verified": 24500
+      "pin": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "verified": 25500
     },
     {
       "name": "us_ira_contribution_limit",
@@ -21,8 +21,8 @@
       "type": "number",
       "unit": "USD per mile",
       "question": "The IRS standard mileage rate for business use of a car for the current year, in US dollars per mile.",
-      "pin": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
-      "verified": 0.76
+      "pin": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027",
+      "verified": 0.765
     },
     {
       "name": "us_social_security_wage_base",
