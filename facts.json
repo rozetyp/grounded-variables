@@ -1,6 +1,105 @@
 {
   "updated": "2027-01-01",
   "facts": {
+    "stripe_us_card_percent_fee": {
+      "value": 2.9,
+      "unit": "percent",
+      "area": "prices",
+      "question": "The percentage fee Stripe charges per successful domestic online card transaction on standard US pricing, as a percent.",
+      "source": "https://stripe.com/pricing",
+      "quote": "2.9% + $0.30 per successful transaction for domestic cards",
+      "checked_at": "2027-01-01",
+      "rechecking": false,
+      "changed_at": "2027-01-01"
+    },
+    "stripe_us_card_fixed_fee": {
+      "value": 0.3,
+      "unit": "USD",
+      "area": "prices",
+      "question": "The fixed fee Stripe adds per successful domestic online card transaction on standard US pricing, in US dollars.",
+      "source": "https://stripe.com/pricing",
+      "quote": "2.9% + $0.30 per successful transaction for domestic cards",
+      "checked_at": "2027-01-01",
+      "rechecking": false,
+      "changed_at": "2027-01-01"
+    },
+    "openai_gpt_6_3_astra_input_price": {
+      "value": 8,
+      "unit": "USD per 1M tokens",
+      "area": "prices",
+      "question": "The standard OpenAI API price of GPT-6.3 Astra per 1 million input tokens, in US dollars, not cached and not batch.",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "quote": "Input\n$8.00",
+      "checked_at": "2027-01-01",
+      "rechecking": false,
+      "changed_at": "2027-01-01"
+    },
+    "openai_gpt_6_3_astra_output_price": {
+      "value": 40,
+      "unit": "USD per 1M tokens",
+      "area": "prices",
+      "question": "The standard OpenAI API price of GPT-6.3 Astra per 1 million output tokens, in US dollars, not batch.",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "quote": "Output\n$40.00",
+      "checked_at": "2027-01-01",
+      "rechecking": false,
+      "changed_at": "2027-01-01"
+    },
+    "chatgpt_plus_monthly_price": {
+      "value": 20,
+      "unit": "USD per month",
+      "area": "prices",
+      "question": "The monthly price of ChatGPT Plus in the US, in US dollars.",
+      "source": "https://chatgpt.com/pricing/",
+      "quote": "Plus\nDo more with advanced intelligence\n$20\n/ month",
+      "checked_at": "2027-01-01",
+      "rechecking": false,
+      "changed_at": "2027-01-01"
+    },
+    "claude_opus_5_6_input_price": {
+      "value": 4,
+      "unit": "USD per 1M tokens",
+      "area": "prices",
+      "question": "The standard Claude API price of Claude Opus 5.6 per 1 million input tokens, in US dollars, not cached and not batch.",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "quote": "Claude Opus 5.6 For long-running agentic coding and knowledge work | $4 / MTok",
+      "checked_at": "2027-01-01",
+      "rechecking": false,
+      "changed_at": "2027-01-01"
+    },
+    "claude_opus_5_6_output_price": {
+      "value": 20,
+      "unit": "USD per 1M tokens",
+      "area": "prices",
+      "question": "The standard Claude API price of Claude Opus 5.6 per 1 million output tokens, in US dollars, not batch.",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "quote": "Claude Opus 5.6 For long-running agentic coding and knowledge work | $4 / MTok | $20 / MTok",
+      "checked_at": "2027-01-01",
+      "rechecking": false,
+      "changed_at": "2027-01-01"
+    },
+    "claude_pro_monthly_price": {
+      "value": 20,
+      "unit": "USD per month",
+      "area": "prices",
+      "question": "The price of Claude Pro per month when billed monthly, in US dollars.",
+      "source": "https://claude.com/pricing",
+      "quote": "$20 if billed monthly.",
+      "checked_at": "2027-01-01",
+      "rechecking": false,
+      "changed_at": "2027-01-01"
+    },
+    "github_copilot_pro_monthly_price": {
+      "value": 10,
+      "unit": "USD per month",
+      "area": "prices",
+      "question": "The price of GitHub Copilot Pro per month for an individual, in US dollars.",
+      "source": "https://github.com/features/copilot/plans",
+      "quote": "Pro\nFor everyday coding with agents in GitHub Copilot.\n$ 10 USD per user / month",
+      "checked_at": "2027-01-01",
+      "rechecking": false,
+      "changed_at": "2027-01-01"
+    },
     "us_401k_elective_deferral_limit": {
       "value": 25500,
       "unit": "USD",
@@ -35,15 +134,15 @@
       "changed_at": "2027-01-01"
     },
     "us_social_security_wage_base": {
-      "value": 184500,
+      "value": 192300,
       "unit": "USD",
       "area": "us-tax-payroll",
       "question": "The Social Security contribution and benefit base (maximum taxable earnings) for earnings in the current calendar year, in US dollars.",
       "source": "https://www.ssa.gov/oact/cola/cbb.html",
-      "quote": "2026 | 184,500",
-      "checked_at": "2026-12-31",
+      "quote": "For earnings in 2027, this base is $192,300 .",
+      "checked_at": "2027-01-01",
       "rechecking": false,
-      "changed_at": "2026-12-10"
+      "changed_at": "2027-01-01"
     },
     "us_social_security_cola": {
       "value": 3.6,
@@ -261,7 +360,7 @@
       "question": "The version number of the latest Ubuntu LTS release, for example 24.04.",
       "source": "https://ubuntu.com/download/server",
       "quote": "Ubuntu 26.04.1 LTS\nThe latest LTS version of Ubuntu Server.",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "rechecking": false,
       "changed_at": "2026-12-31"
     },

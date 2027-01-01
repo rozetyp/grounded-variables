@@ -4,6 +4,10 @@ Every value that changed, newest first. Tracking began on 2026-12-10 with the va
 
 ## 2027-01-01
 
+- `us_social_security_wage_base`: 184500 → 192300 ([source](https://www.ssa.gov/oact/cola/cbb.html))
+
+## 2027-01-01
+
 - `us_401k_elective_deferral_limit`: 24500 → 25500 ([source](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500))
 - `us_irs_business_mileage_rate`: 0.76 → 0.765 ([source](https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027))
 

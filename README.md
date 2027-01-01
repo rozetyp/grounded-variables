@@ -44,6 +44,20 @@ This catalog takes each fact from its official source because the catalog is a p
 Every value links to its source. `Changed` is the date the value last changed in this catalog, which started on 2026-12-10.
 
 <!-- facts:start -->
+### Prices of tools apps are built on
+
+| Fact | Value | Source | Changed |
+|---|---|---|---|
+| `stripe_us_card_percent_fee` | 2.9% | [stripe.com](https://stripe.com/pricing) | 2027-01-01 |
+| `stripe_us_card_fixed_fee` | $0.30 | [stripe.com](https://stripe.com/pricing) | 2027-01-01 |
+| `openai_gpt_6_3_astra_input_price` | $8 / 1M tokens | [developers.openai.com](https://developers.openai.com/api/docs/models/gpt-6.3-astra) | 2027-01-01 |
+| `openai_gpt_6_3_astra_output_price` | $40 / 1M tokens | [developers.openai.com](https://developers.openai.com/api/docs/models/gpt-6.3-astra) | 2027-01-01 |
+| `chatgpt_plus_monthly_price` | $20 / month | [chatgpt.com](https://chatgpt.com/pricing/) | 2027-01-01 |
+| `claude_opus_5_6_input_price` | $4 / 1M tokens | [platform.claude.com](https://platform.claude.com/docs/en/about-claude/pricing) | 2027-01-01 |
+| `claude_opus_5_6_output_price` | $20 / 1M tokens | [platform.claude.com](https://platform.claude.com/docs/en/about-claude/pricing) | 2027-01-01 |
+| `claude_pro_monthly_price` | $20 / month | [claude.com](https://claude.com/pricing) | 2027-01-01 |
+| `github_copilot_pro_monthly_price` | $10 / month | [github.com](https://github.com/features/copilot/plans) | 2027-01-01 |
+
 ### US tax, payroll and benefits
 
 | Fact | Value | Source | Changed |
@@ -51,7 +65,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 | `us_401k_elective_deferral_limit` | $25,500 | [irs.gov](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500) | 2027-01-01 |
 | `us_ira_contribution_limit` | $7,500 | [irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) | 2026-12-10 |
 | `us_irs_business_mileage_rate` | $0.77 / mile | [irs.gov](https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027) | 2027-01-01 |
-| `us_social_security_wage_base` | $184,500 | [ssa.gov](https://www.ssa.gov/oact/cola/cbb.html) | 2026-12-10 |
+| `us_social_security_wage_base` | $192,300 | [ssa.gov](https://www.ssa.gov/oact/cola/cbb.html) | 2027-01-01 |
 | `us_social_security_cola` | 3.6% | [ssa.gov](https://www.ssa.gov/oact/cola/latestCOLA.html) | 2026-12-10 |
 | `us_federal_minimum_wage` | $7.25 / hour | [dol.gov](https://www.dol.gov/agencies/whd/minimum-wage) | 2026-12-10 |
 | `us_poverty_guideline_one_person` | $15,960 / year | [aspe.hhs.gov](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines) | 2026-12-10 |
