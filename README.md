@@ -2,13 +2,43 @@
 
 **Values your code depends on, each defined by one sentence and kept current from the page that states it.**
 
-A Grounded Variable is any value your code depends on that someone else changes: what an API costs, the latest version of a library, a plan's limit, a rule in someone's terms, a tax rate, who runs a company. You define it by what it means, not by where it sits on a page. [Grounder](https://grounder.dev/variables) finds the page that states it, works out which value your sentence means, and keeps it current, with the line from the page as proof.
+A Grounded Variable is any value your code depends on that someone else changes: what an API costs, the latest version of a library, a plan's limit, a rule in someone's terms, a tax rate, who runs a company. You define it by what it means, not by where it sits on a page. [Grounder](https://grounder.dev/variables) finds the page that states it, an AI model reads which value your sentence means, and it's checked again every day. Each value comes with the line it was read from.
 
-This repo is a public catalog of ready-made ones, as JSON, refreshed daily: Stripe fees, OpenAI, Claude and GitHub Copilot prices, 401(k) and IRS limits, minimum wages, VAT and interest rates, the latest Python, Go and Rust versions, the current Node.js LTS, the current Anthropic and OpenAI models, and when 17 free plans pause or delete an unused project. To make your own, see [Any page, any value](#any-page-any-value).
+This repo is a public catalog of ready-made ones in [one JSON file](https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json), no key needed: Stripe fees, OpenAI, Claude and GitHub Copilot prices, 401(k) and IRS limits, minimum wages, VAT and interest rates, the latest Python, Go and Rust versions, the current Node.js LTS, the current Anthropic and OpenAI models, and when 17 free plans pause or delete an unused project. [Use it](#use-it), see [the values](#the-catalog), or [make your own](#any-page-any-value). Values [can be wrong](#it-can-be-wrong), so read that part first.
 
 Read them as web pages, grouped by topic, at [grounder.dev/constants](https://grounder.dev/constants). One page is built on them: [what happens to your free project when you stop using it](https://grounder.dev/free-plans).
 
 Until December 2026 this repo was called `live-constants`. Old links lead here, and every fact keeps its name.
+
+## Use it
+
+**From this repo, no key.** [`facts.json`](https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json) is rebuilt twice a day:
+
+```bash
+curl -s https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json | jq '.facts.us_401k_elective_deferral_limit.value'
+# 25500
+```
+
+```python
+import json, urllib.request
+facts = json.load(urllib.request.urlopen(
+    "https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json"))["facts"]
+f = facts["us_401k_elective_deferral_limit"]
+limit = f["value"]                                          # 25500
+if f["rechecking"]:                                         # the latest read was held back
+    print("last confirmed", f["checked_at"])
+```
+
+Besides `value` and `unit`, each fact carries its catalog `area`, its defining sentence (`question`), its `source` page and `quote`, when it was last read (`checked_at`) and last changed (`changed_at`), and `rechecking`, which is true when the latest read was held back and the last confirmed value is shown instead.
+
+**Live, one value at a time.** Every fact here is a public [Grounded Variable](https://grounder.dev/variables), readable with any [free key](https://grounder.dev/#start). A read returns the bare value, and the `X-Variable-Safe: true|false` header tells you whether it is safe to use right now:
+
+```bash
+curl -H "Authorization: Bearer $GROUNDER_API_KEY" https://grounder.dev/v/uk_national_living_wage
+# 12.71
+```
+
+**In an AI agent.** [Connect Grounder over MCP](https://grounder.dev/connect) and the `get_variable` tool reads any of these by name, so an agent quotes the current figure instead of the one it was trained on.
 
 ## One sentence, one value
 
@@ -29,9 +59,9 @@ When the page states a new price, the value follows it at the next check. If the
 ## Why not hardcode it, scrape it or ask a chatbot?
 
 - **Hardcode it** and it is right the day you type it and wrong on a day nobody tells you about: a `MAX_401K = 23000` in a payroll script, a `VAT = 0.19` in a checkout, a `model="..."` that was the newest when you wrote it.
-- **Scrape it** and you get whatever sits at a position on a page. A redesign breaks the scraper, and it can't tell this year's limit from next year's announced one, or the base limit from the catch-up limit printed next to it.
+- **Scrape it** and you get whatever sits at a position on a page. A redesign breaks the scraper, or it starts returning a different number from the same place.
 - **Ask a chatbot** and you can get two answers if you ask twice, and both may be from its training year.
-- **Make it a Grounded Variable** and it answers the sentence: one value for every reader, so a redesign that still states the value doesn't break it.
+- **Make it a Grounded Variable** and it answers the sentence: one value for every reader, and a redesign that still states the value usually changes nothing.
 
 ## Any page, any value
 
@@ -41,7 +71,7 @@ This catalog takes each fact from its official source because the catalog is a p
 
 ## The catalog
 
-Every value links to its source. `Changed` is the date the value last changed in this catalog, which started on 2026-12-10.
+Every value links to its source. `Changed` is the date the value last changed in this catalog, or the date it was added.
 
 <!-- facts:start -->
 ### Prices of tools apps are built on
@@ -143,33 +173,6 @@ Every value links to its source. `Changed` is the date the value last changed in
 Updated 2027-01-01.
 <!-- facts:end -->
 
-## Use it
-
-**From this repo, no key.** [`facts.json`](https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json) is rebuilt every day:
-
-```bash
-curl -s https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json | jq '.facts.us_401k_elective_deferral_limit.value'
-# 25500
-```
-
-```python
-import json, urllib.request
-facts = json.load(urllib.request.urlopen(
-    "https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json"))["facts"]
-limit = facts["us_401k_elective_deferral_limit"]["value"]   # 25500
-```
-
-Besides `value` and `unit`, each fact carries its catalog `area`, its defining sentence (`question`), its `source` page and `quote`, when it was last read (`checked_at`) and last changed (`changed_at`), and `rechecking`, which is true when the latest read was held back and the last confirmed value is shown instead.
-
-**Live, one value at a time.** Every fact here is a public [Grounded Variable](https://grounder.dev/variables), readable with any [free key](https://grounder.dev/#start). A read returns the bare value, and the `X-Variable-Safe: true|false` header tells you whether it is safe to use right now:
-
-```bash
-curl -H "Authorization: Bearer $GROUNDER_API_KEY" https://grounder.dev/v/uk_national_living_wage
-# 12.71
-```
-
-**In an AI agent.** [Connect Grounder over MCP](https://grounder.dev/connect) and the `get_variable` tool reads any of these by name, so an agent quotes the current figure instead of the one it was trained on.
-
 ## How a value gets here
 
 - Each fact is read from the page linked in the catalog, every day.
@@ -183,10 +186,14 @@ curl -H "Authorization: Bearer $GROUNDER_API_KEY" https://grounder.dev/v/uk_nati
 
 [Open a request](../../issues/new?template=request-a-fact.yml) with the sentence that defines the value and, if you know it, the page that states it.
 
-## Limits
+## It can be wrong
 
-- Values are read from the linked pages, not reviewed by a tax or legal professional. Nothing here is advice. If a value disagrees with its source, the source is right, and please open an issue.
-- `facts.json` is rebuilt twice a day and Grounder re-reads each catalog source once a day, so a value is usually no more than about a day behind its page. Variables you declare yourself can be checked more often.
+- **An AI model reads the pages.** The quote shows the line it used. It can still pick the wrong line, or miss that a change hasn't started yet. On 30 December 2026 this catalog said Ubuntu `26.04` for a day, when its own quote said `26.04.1`. The check now refuses that.
+- **Yearly figures can need a person.** On 1 January 2027 the 401(k) limit and the mileage rate were moved by hand to the pages that state the 2027 figures.
+- **A source can show you something else.** Some pages change with your country: the Stripe and ChatGPT prices here are the US ones.
+- **Nothing here is advice.** No tax or legal professional reviews it. If a value disagrees with its source, the source is right, and please open an issue.
+
+`facts.json` is rebuilt twice a day and Grounder reads each source once a day, so a value is usually no more than about a day behind its page. Keep a fallback in your code, and have a person approve changes where a wrong number costs money.
 
 ## License
 

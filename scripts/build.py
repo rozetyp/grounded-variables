@@ -33,23 +33,27 @@ def live():
 
 
 def supported(value, quote):
-    """True when the quote itself states the value, so a published value always has its evidence."""
-    q = re.sub(r"[,\s]", "", (quote or "")).lower()
+    """True when the quote itself states the value, so a published value always has its evidence.
+
+    The value must stand alone: 26.04 is not in "26.04.1", and 2.9 is not in "12.9%"."""
+    q = " ".join((quote or "").lower().split())
     if not q or value is None:
         return False
     if isinstance(value, bool):
         return True
+    alone = lambda form, before=r"\d.,": re.search(rf"(?<![{before}]){form}(?!\d|[.,]\d)", q)
     if isinstance(value, (int, float)):
-        if float(value).is_integer() and abs(value) < 100:   # a small number must stand alone: 1 is not in "2026-01-15"
+        q = re.sub(r"(?<=\d)[, ](?=\d{3}(?!\d))", "", q)        # 192,300
+        if float(value).is_integer():
             n = int(value)
-            word = rf"|\b{WORDS[n]}\b" if 0 <= n < len(WORDS) else ""
-            return bool(re.search(rf"(?<![\d.,-]){n}(?:\.0+)?(?![\d]|[.,]\d){word}", quote.lower()))
-        forms = {f"{value:g}", f"{value:.2f}", f"{value:.1f}", str(int(value)) if float(value).is_integer() else ""}
+            return bool(alone(rf"{n}(?:\.0+)?", r"\d.,-") or   # 1 is not in "2026-01-15"
+                        (0 <= n < len(WORDS) and re.search(rf"\b{WORDS[n]}\b", q)))
+        forms = {f"{value:g}", f"{value:.2f}" if round(value, 2) == value else "", str(value)}
         if 0 < value < 1:
             forms.add(f"{value * 100:g}")            # 0.76 stated as "76 cents"
-        return any(f and f in q for f in forms)
-    v = str(value).lower().replace(" ", "")
-    return v in q or v.lstrip("v") in q
+        return any(f and alone(re.escape(f)) for f in forms)
+    v = re.escape(" ".join(str(value).lower().split())).removeprefix("v")
+    return bool(re.search(rf"(?<![\d.]){v}(?!\d|\.\d)", q))
 
 
 def matches(value, verified):
