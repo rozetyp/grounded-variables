@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "facts": {
     "us_401k_elective_deferral_limit": {
-      "value": 24500,
+      "value": 25500,
       "unit": "USD",
       "area": "us-tax-payroll",
       "question": "The maximum elective deferral an employee can contribute to a 401(k) plan for the current tax year, in US dollars, not counting catch-up contributions.",
-      "source": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits",
-      "quote": "The limit on employee elective deferrals (for traditional and safe harbor plans) is: $24,500 in 2026, subject to cost-of-living adjustments",
-      "checked_at": "2026-12-31",
+      "source": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "quote": "The annual contribution limit for employees who participate in 401(k), 403(b), governmental 457 plans, and the federal government’s Thrift Savings Plan is increased to $25,500, up from $24,500 for 2026.",
+      "checked_at": "2027-01-01",
       "rechecking": false,
-      "changed_at": "2026-12-10"
+      "changed_at": "2027-01-01"
     },
     "us_ira_contribution_limit": {
       "value": 7500,
@@ -24,15 +24,15 @@
       "changed_at": "2026-12-10"
     },
     "us_irs_business_mileage_rate": {
-      "value": 0.76,
+      "value": 0.765,
       "unit": "USD per mile",
       "area": "us-tax-payroll",
       "question": "The IRS standard mileage rate for business use of a car for the current year, in US dollars per mile.",
-      "source": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
-      "quote": "2026 (July 1 – Dec. 31) | 76 | 14 | 23.5 | IR-2026-29",
-      "checked_at": "2026-12-31",
+      "source": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027",
+      "quote": "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5 cents per mile  driven for business use",
+      "checked_at": "2027-01-01",
       "rechecking": false,
-      "changed_at": "2026-12-10"
+      "changed_at": "2027-01-01"
     },
     "us_social_security_wage_base": {
       "value": 184500,
